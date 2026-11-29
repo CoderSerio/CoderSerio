@@ -80,11 +80,11 @@
 ## ⚡ Latest Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. 👍 Approved [#231](https://github.com/vooyajs/vooya/pull/231#pullrequestreview-6100613409) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
-2. 👍 Approved [#249](https://github.com/vooyajs/vooya/pull/249#pullrequestreview-6100613026) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
-3. 👍 Approved [#250](https://github.com/vooyajs/vooya/pull/250#pullrequestreview-6100612618) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
-4. 👍 Approved [#232](https://github.com/vooyajs/vooya/pull/232#pullrequestreview-6100612195) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
-5. ❌ Closed PR [#3](undefined) in [vooyajs/fs](https://github.com/vooyajs/fs)<br>
+1. ⬆️ Pushed undefined commit(s) to [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
+2. 👍 Approved [#231](https://github.com/vooyajs/vooya/pull/231#pullrequestreview-6100613409) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
+3. 👍 Approved [#249](https://github.com/vooyajs/vooya/pull/249#pullrequestreview-6100613026) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
+4. 👍 Approved [#250](https://github.com/vooyajs/vooya/pull/250#pullrequestreview-6100612618) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
+5. 👍 Approved [#232](https://github.com/vooyajs/vooya/pull/232#pullrequestreview-6100612195) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
