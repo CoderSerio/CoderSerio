@@ -80,11 +80,11 @@
 ## ⚡ Latest Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [CoderSerio/moojicut](https://github.com/CoderSerio/moojicut)<br>
-2. 🔱 Forked [CoderSerio/run-abroad](https://github.com/CoderSerio/run-abroad) from [RadishXN/run-abroad](https://github.com/RadishXN/run-abroad)<br>
-3. ⬆️ Pushed undefined commit(s) to [CoderSerio/moojicut](https://github.com/CoderSerio/moojicut)<br>
-4. ⬆️ Pushed undefined commit(s) to [CoderSerio/moojicut](https://github.com/CoderSerio/moojicut)<br>
-5. ✌️ Released [Mooji Cut 0.1.0-alpha.25](https://github.com/CoderSerio/moojicut/releases/tag/v0.1.0-alpha.25) in [CoderSerio/moojicut](https://github.com/CoderSerio/moojicut)<br>
+1. 👍 Approved [#231](https://github.com/vooyajs/vooya/pull/231#pullrequestreview-6100613409) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
+2. 👍 Approved [#249](https://github.com/vooyajs/vooya/pull/249#pullrequestreview-6100613026) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
+3. 👍 Approved [#250](https://github.com/vooyajs/vooya/pull/250#pullrequestreview-6100612618) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
+4. 👍 Approved [#232](https://github.com/vooyajs/vooya/pull/232#pullrequestreview-6100612195) in [vooyajs/vooya](https://github.com/vooyajs/vooya)<br>
+5. ❌ Closed PR [#3](undefined) in [vooyajs/fs](https://github.com/vooyajs/fs)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
