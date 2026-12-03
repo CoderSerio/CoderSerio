@@ -81,8 +81,6 @@
 
 <!--RECENT_ACTIVITY:start-->
 
-Beijing time (UTC+8)
-
 1. `2026-12-04 01:37` · Opened PR [#3682](https://github.com/voidzero-dev/vite-plus/pull/3682) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
 2. `2026-12-03 23:40` · Starred [voidzero-dev/void](https://github.com/voidzero-dev/void)
 3. `2026-12-03 20:41` · Merged PR [#3679](https://github.com/voidzero-dev/vite-plus/pull/3679) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
