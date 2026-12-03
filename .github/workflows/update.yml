@@ -13,12 +13,19 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - uses: Readme-Workflows/recent-activity@v2.4.1
+      - name: Update recent activity
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          GH_USERNAME: CoderSerio
-          MAX_LINES: 3
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "users/$GITHUB_REPOSITORY_OWNER/events/public?per_page=100" | python3 .github/scripts/update_activity.py
+          if ! git diff --quiet -- README.md; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add README.md
+            git commit -m 'chore: update recent activity'
+            git push
+          fi
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://furrycoder.com/rss.xml"
