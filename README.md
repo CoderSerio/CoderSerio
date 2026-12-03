@@ -80,11 +80,11 @@
 ## ⚡ Latest Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. 💬 Commented on [#16362](https://github.com/web-infra-dev/rspack/pull/16362#issuecomment-7340093552) in [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack)<br>
-2. 💬 Commented on [#16362](https://github.com/web-infra-dev/rspack/pull/16362#issuecomment-7339891751) in [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack)<br>
-3. 💬 Commented on [#3616](https://github.com/voidzero-dev/vite-plus/pull/3616#issuecomment-7333569397) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)<br>
-4. 💬 Commented on [#3636](https://github.com/voidzero-dev/vite-plus/pull/3636#issuecomment-7333373264) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)<br>
-5. ⬆️ Pushed undefined commit(s) to [atom-universe/.github](https://github.com/atom-universe/.github)<br>
+1. ⬆️ Pushed undefined commit(s) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)<br>
+2. 💬 Commented on [#16362](https://github.com/web-infra-dev/rspack/pull/16362#issuecomment-7340093552) in [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack)<br>
+3. 💬 Commented on [#16362](https://github.com/web-infra-dev/rspack/pull/16362#issuecomment-7339891751) in [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack)<br>
+4. 💬 Commented on [#3616](https://github.com/voidzero-dev/vite-plus/pull/3616#issuecomment-7333569397) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)<br>
+5. 💬 Commented on [#3636](https://github.com/voidzero-dev/vite-plus/pull/3636#issuecomment-7333373264) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
