@@ -81,11 +81,13 @@
 
 <!--RECENT_ACTIVITY:start-->
 
-1. `2026-12-04 08:25` · Opened PR [#6](https://github.com/CoderSerio/java-npm/pull/6) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-2. `2026-12-04 01:37` · Opened PR [#3682](https://github.com/voidzero-dev/vite-plus/pull/3682) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-3. `2026-12-03 23:40` · Starred [voidzero-dev/void](https://github.com/voidzero-dev/void)
-4. `2026-12-03 20:41` · Merged PR [#3679](https://github.com/voidzero-dev/vite-plus/pull/3679) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-5. `2026-12-03 20:04` · Commented on [#3033](https://github.com/voidzero-dev/vite-plus/issues/3033#issuecomment-7377580616) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+Beijing time (UTC+8)
+
+1. `2026-12-04 15:06` · Opened PR [#7](https://github.com/CoderSerio/java-npm/pull/7) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+2. `2026-12-04 12:19` · Opened PR [#3690](https://github.com/voidzero-dev/vite-plus/pull/3690) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+3. `2026-12-04 11:40` · Starred [redai-studio/Nebula](https://github.com/redai-studio/Nebula)
+4. `2026-12-04 11:17` · Starred [sorrycc/product-words](https://github.com/sorrycc/product-words)
+5. `2026-12-04 10:50` · Commented on [#3033](https://github.com/voidzero-dev/vite-plus/issues/3033#issuecomment-7399398254) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
