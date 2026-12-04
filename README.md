@@ -81,8 +81,6 @@
 
 <!--RECENT_ACTIVITY:start-->
 
-Beijing time (UTC+8)
-
 1. `2026-12-04 08:25` · Opened PR [#6](https://github.com/CoderSerio/java-npm/pull/6) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
 2. `2026-12-04 01:37` · Opened PR [#3682](https://github.com/voidzero-dev/vite-plus/pull/3682) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
 3. `2026-12-03 23:40` · Starred [voidzero-dev/void](https://github.com/voidzero-dev/void)
