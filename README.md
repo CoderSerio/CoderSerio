@@ -81,8 +81,6 @@
 
 <!--RECENT_ACTIVITY:start-->
 
-Beijing time (UTC+8)
-
 1. `2026-12-05 19:31` · Starred [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
 2. `2026-12-05 19:28` · Merged PR [#264](https://github.com/vooyajs/vooya/pull/264) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
 3. `2026-12-05 19:24` · Merged PR [#12](https://github.com/CoderSerio/java-npm/pull/12) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)

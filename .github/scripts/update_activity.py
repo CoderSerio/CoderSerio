@@ -62,7 +62,7 @@ def main():
         raise ValueError("Expected one recent activity section in README.md")
     before, rest = original.split(start)
     _, after = rest.split(end)
-    block = "\n\nBeijing time (UTC+8)\n\n" + "\n".join(rows) + "\n"
+    block = "\n\n" + "\n".join(rows) + "\n"
     readme.write_text(before + start + block + end + after)
 
 
