@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-04 15:06` · Opened PR [#7](https://github.com/CoderSerio/java-npm/pull/7) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-2. `2026-12-04 12:19` · Opened PR [#3690](https://github.com/voidzero-dev/vite-plus/pull/3690) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-3. `2026-12-04 11:40` · Starred [redai-studio/Nebula](https://github.com/redai-studio/Nebula)
-4. `2026-12-04 11:17` · Starred [sorrycc/product-words](https://github.com/sorrycc/product-words)
-5. `2026-12-04 11:07` · Created branch in [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
+1. `2026-12-05 19:31` · Starred [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+2. `2026-12-05 19:28` · Merged PR [#264](https://github.com/vooyajs/vooya/pull/264) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+3. `2026-12-05 19:24` · Merged PR [#12](https://github.com/CoderSerio/java-npm/pull/12) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+4. `2026-12-05 19:23` · Opened PR [#12](https://github.com/CoderSerio/java-npm/pull/12) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+5. `2026-12-05 19:10` · Merged PR [#3690](https://github.com/voidzero-dev/vite-plus/pull/3690) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
