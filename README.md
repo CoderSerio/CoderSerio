@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-05 19:31` · Starred [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-2. `2026-12-05 19:28` · Merged PR [#264](https://github.com/vooyajs/vooya/pull/264) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
-3. `2026-12-05 19:24` · Merged PR [#12](https://github.com/CoderSerio/java-npm/pull/12) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-4. `2026-12-05 19:23` · Opened PR [#12](https://github.com/CoderSerio/java-npm/pull/12) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-5. `2026-12-05 19:10` · Merged PR [#3690](https://github.com/voidzero-dev/vite-plus/pull/3690) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+1. `2026-12-06 05:22` · Opened PR [#24](https://github.com/CoderSerio/java-npm/pull/24) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+2. `2026-12-06 04:01` · Reviewed [#23](https://github.com/CoderSerio/java-npm/pull/23#pullrequestreview-6205598242) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+3. `2026-12-06 04:01` · Commented on [#23](https://github.com/CoderSerio/java-npm/pull/23#discussion_r4813053753) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+4. `2026-12-06 03:57` · Reviewed [#23](https://github.com/CoderSerio/java-npm/pull/23#pullrequestreview-6205582109) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+5. `2026-12-06 03:57` · Commented on [#23](https://github.com/CoderSerio/java-npm/pull/23#discussion_r4813038022) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
