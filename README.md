@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-06 18:28` · Opened PR [#3719](https://github.com/voidzero-dev/vite-plus/pull/3719) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-2. `2026-12-06 14:04` · Pushed [26558b0](https://github.com/CoderSerio/java-npm/commit/26558b042c106b7bd7e501fbb111f8a893d79233) to [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-3. `2026-12-06 14:04` · Merged PR [#24](https://github.com/CoderSerio/java-npm/pull/24) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-4. `2026-12-06 14:01` · Merged PR [#23](https://github.com/CoderSerio/java-npm/pull/23) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-5. `2026-12-06 13:09` · Reviewed [#23](https://github.com/CoderSerio/java-npm/pull/23#pullrequestreview-6208655205) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+1. `2026-12-07 01:40` · Pushed [ae01a94](https://github.com/CoderSerio/java-npm/commit/ae01a943fb7485a206fdaa68b86d32aeb3adae11) to [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+2. `2026-12-07 01:40` · Merged PR [#26](https://github.com/CoderSerio/java-npm/pull/26) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+3. `2026-12-07 01:37` · Merged PR [#25](https://github.com/CoderSerio/java-npm/pull/25) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+4. `2026-12-07 01:36` · Pushed [8d12266](https://github.com/CoderSerio/vite-plus/commit/8d12266fc66288e0fa480794769e09cae0edc7ab) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
+5. `2026-12-07 00:36` · Opened PR [#1066](https://github.com/voidzero-dev/vite-task/pull/1066) in [voidzero-dev/vite-task](https://github.com/voidzero-dev/vite-task)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
