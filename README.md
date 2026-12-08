@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-08 02:41` · Opened PR [#3749](https://github.com/voidzero-dev/vite-plus/pull/3749) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-2. `2026-12-08 01:44` · Published a release in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
-3. `2026-12-07 16:41` · Starred [stablyai/orca](https://github.com/stablyai/orca)
-4. `2026-12-07 16:01` · Merged PR [#3719](https://github.com/voidzero-dev/vite-plus/pull/3719) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-5. `2026-12-07 15:24` · Merged PR [#31](https://github.com/CoderSerio/java-npm/pull/31) in [CoderSerio/java-npm](https://github.com/CoderSerio/java-npm)
+1. `2026-12-08 19:09` · Merged PR [#3761](https://github.com/voidzero-dev/vite-plus/pull/3761) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+2. `2026-12-08 17:08` · Opened PR [#3761](https://github.com/voidzero-dev/vite-plus/pull/3761) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+3. `2026-12-08 16:47` · Assigned issue [#270](https://github.com/vooyajs/vooya/issues/270) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+4. `2026-12-08 16:47` · Assigned issue [#270](https://github.com/vooyajs/vooya/issues/270) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+5. `2026-12-08 16:33` · Starred [hoshyo/Kairos](https://github.com/hoshyo/Kairos)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
