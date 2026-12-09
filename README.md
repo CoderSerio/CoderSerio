@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-08 22:17` · Merged PR [#3616](https://github.com/voidzero-dev/vite-plus/pull/3616) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-2. `2026-12-08 19:09` · Merged PR [#3761](https://github.com/voidzero-dev/vite-plus/pull/3761) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-3. `2026-12-08 17:08` · Opened PR [#3761](https://github.com/voidzero-dev/vite-plus/pull/3761) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-4. `2026-12-08 16:47` · Assigned issue [#270](https://github.com/vooyajs/vooya/issues/270) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
-5. `2026-12-08 16:47` · Assigned issue [#270](https://github.com/vooyajs/vooya/issues/270) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+1. `2026-12-09 17:09` · Merged PR [#3787](https://github.com/voidzero-dev/vite-plus/pull/3787) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+2. `2026-12-09 16:07` · Reviewed [#3787](https://github.com/voidzero-dev/vite-plus/pull/3787#pullrequestreview-6256341940) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+3. `2026-12-09 16:05` · Reviewed [#3787](https://github.com/voidzero-dev/vite-plus/pull/3787#pullrequestreview-6256323083) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+4. `2026-12-09 14:29` · Opened PR [#3787](https://github.com/voidzero-dev/vite-plus/pull/3787) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+5. `2026-12-08 22:17` · Merged PR [#3616](https://github.com/voidzero-dev/vite-plus/pull/3616) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
