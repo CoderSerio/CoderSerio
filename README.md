@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-11 23:36` · Merged PR [#3808](https://github.com/voidzero-dev/vite-plus/pull/3808) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-2. `2026-12-11 12:49` · Pushed [75f8c4d](https://github.com/CoderSerio/vite-plus/commit/75f8c4d855a8d20bcc1a74a6ea5dc9b7e0bdbf59) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
-3. `2026-12-11 12:41` · Pushed [610c655](https://github.com/CoderSerio/vite-plus/commit/610c655ae07fad15bc44ed6be170c0223357760f) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
-4. `2026-12-11 12:10` · Commented on [#3808](https://github.com/voidzero-dev/vite-plus/pull/3808#issuecomment-7609522954) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-5. `2026-12-10 19:48` · Opened PR [#3808](https://github.com/voidzero-dev/vite-plus/pull/3808) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+1. `2026-12-12 18:01` · Merged PR [#1](https://github.com/CoderSerio/cat-dog/pull/1) in [CoderSerio/cat-dog](https://github.com/CoderSerio/cat-dog)
+2. `2026-12-12 18:01` · Opened PR [#1](https://github.com/CoderSerio/cat-dog/pull/1) in [CoderSerio/cat-dog](https://github.com/CoderSerio/cat-dog)
+3. `2026-12-11 23:36` · Merged PR [#3808](https://github.com/voidzero-dev/vite-plus/pull/3808) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+4. `2026-12-11 12:49` · Pushed [75f8c4d](https://github.com/CoderSerio/vite-plus/commit/75f8c4d855a8d20bcc1a74a6ea5dc9b7e0bdbf59) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
+5. `2026-12-11 12:41` · Pushed [610c655](https://github.com/CoderSerio/vite-plus/commit/610c655ae07fad15bc44ed6be170c0223357760f) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
