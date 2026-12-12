@@ -93,11 +93,11 @@ Beijing time (UTC+8)
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Machine Learning Basics for Engineers](https://furrycoder.com/posts/ai-for-engineers-machine-learning-basics/)
 - [Feopack: How Does Rolldown Split Chunks?](https://furrycoder.com/posts/feopack-rolldown-code-splitting/)
 - [Feopack: What Actually Became Invalid?](https://furrycoder.com/posts/feopack-incremental-builds/)
 - [Feopack: Turning One Build into a Watch Loop](https://furrycoder.com/posts/feopack-watch-mode/)
 - [Feopack: Turning the Compiler Lifecycle into a Plugin System](https://furrycoder.com/posts/feopack-loaders-and-hooks/)
-- [Feopack: Loader Pitch Across Rust and JavaScript](https://furrycoder.com/posts/feopack-pitch-and-js-loaders/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🔗 Connect
