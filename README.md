@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-22 17:23` · Starred [CoderSerio/bundler-gym](https://github.com/CoderSerio/bundler-gym)
-2. `2026-12-22 17:22` · Pushed [f7b4187](https://github.com/CoderSerio/bundler-gym/commit/f7b418717f49a5f14e074b7c348bf43c66c77c15) to [CoderSerio/bundler-gym](https://github.com/CoderSerio/bundler-gym)
-3. `2026-12-22 17:22` · Merged PR [#2](https://github.com/CoderSerio/bundler-gym/pull/2) in [CoderSerio/bundler-gym](https://github.com/CoderSerio/bundler-gym)
-4. `2026-12-22 17:22` · Opened PR [#2](https://github.com/CoderSerio/bundler-gym/pull/2) in [CoderSerio/bundler-gym](https://github.com/CoderSerio/bundler-gym)
-5. `2026-12-21 20:29` · Pushed [36a9a5f](https://github.com/CoderSerio/bundler-gym/commit/36a9a5f3b58ceaa45f0cc5f76f423dae0bb6622a) to [CoderSerio/bundler-gym](https://github.com/CoderSerio/bundler-gym)
+1. `2026-12-23 16:48` · Closed issue [#289](https://github.com/vooyajs/vooya/issues/289) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+2. `2026-12-23 16:48` · Closed issue [#305](https://github.com/vooyajs/vooya/issues/305) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+3. `2026-12-23 16:48` · Closed issue [#304](https://github.com/vooyajs/vooya/issues/304) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+4. `2026-12-23 16:48` · Closed issue [#309](https://github.com/vooyajs/vooya/issues/309) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+5. `2026-12-23 16:48` · Closed issue [#311](https://github.com/vooyajs/vooya/issues/311) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
