@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-24 20:01` · Closed issue [#129](https://github.com/vooyajs/vooya/issues/129) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
-2. `2026-12-24 20:01` · Commented on [#129](https://github.com/vooyajs/vooya/issues/129#issuecomment-8032196317) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
-3. `2026-12-24 20:01` · Closed issue [#240](https://github.com/vooyajs/vooya/issues/240) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
-4. `2026-12-24 20:01` · Commented on [#240](https://github.com/vooyajs/vooya/issues/240#issuecomment-8032194775) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
-5. `2026-12-24 20:01` · Closed issue [#312](https://github.com/vooyajs/vooya/issues/312) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+1. `2026-12-24 21:22` · Opened PR [#328](https://github.com/vooyajs/vooya/pull/328) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+2. `2026-12-24 20:34` · Merged PR [#327](https://github.com/vooyajs/vooya/pull/327) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+3. `2026-12-24 20:19` · Opened PR [#327](https://github.com/vooyajs/vooya/pull/327) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+4. `2026-12-24 20:01` · Closed issue [#129](https://github.com/vooyajs/vooya/issues/129) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+5. `2026-12-24 20:01` · Commented on [#129](https://github.com/vooyajs/vooya/issues/129#issuecomment-8032196317) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
