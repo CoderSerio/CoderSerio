@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-25 17:47` · Pushed [e7c75fa](https://github.com/vooyajs/night-sleigh/commit/e7c75fadf0a62b69dd35f3d7bb8223ea41986f89) to [vooyajs/night-sleigh](https://github.com/vooyajs/night-sleigh)
-2. `2026-12-25 17:39` · Commented on [#1154](https://github.com/voidzero-dev/vite-task/pull/1154#issuecomment-8062519509) in [voidzero-dev/vite-task](https://github.com/voidzero-dev/vite-task)
-3. `2026-12-25 16:46` · Pushed [9737571](https://github.com/vooyajs/night-sleigh/commit/9737571a9bd2c436696fc5da35a4401bf5f3098d) to [vooyajs/night-sleigh](https://github.com/vooyajs/night-sleigh)
-4. `2026-12-25 16:46` · Pushed [06037d5](https://github.com/vooyajs/night-sleigh/commit/06037d50b3a3eeef9f286e964c8973eceff3bfd4) to [vooyajs/night-sleigh](https://github.com/vooyajs/night-sleigh)
-5. `2026-12-24 21:22` · Opened PR [#328](https://github.com/vooyajs/vooya/pull/328) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+1. `2026-12-25 21:39` · Pushed [678b1ae](https://github.com/vooyajs/night-sleigh/commit/678b1ae7939a430dc9ac1b730f987ae4b1604952) to [vooyajs/night-sleigh](https://github.com/vooyajs/night-sleigh)
+2. `2026-12-25 21:39` · Pushed [3a811c1](https://github.com/vooyajs/night-sleigh/commit/3a811c1b8703ad277b08060d0808dfd237793f64) to [vooyajs/night-sleigh](https://github.com/vooyajs/night-sleigh)
+3. `2026-12-25 17:47` · Pushed [6d57297](https://github.com/vooyajs/night-sleigh/commit/6d57297ecf8fc24650b1bfae7819641e4d18c579) to [vooyajs/night-sleigh](https://github.com/vooyajs/night-sleigh)
+4. `2026-12-25 17:47` · Pushed [e7c75fa](https://github.com/vooyajs/night-sleigh/commit/e7c75fadf0a62b69dd35f3d7bb8223ea41986f89) to [vooyajs/night-sleigh](https://github.com/vooyajs/night-sleigh)
+5. `2026-12-25 17:39` · Commented on [#1154](https://github.com/voidzero-dev/vite-task/pull/1154#issuecomment-8062519509) in [voidzero-dev/vite-task](https://github.com/voidzero-dev/vite-task)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
