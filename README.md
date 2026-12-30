@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-29 17:17` · Commented on [#183](https://github.com/vooyajs/vooya/issues/183#issuecomment-8180680865) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
-2. `2026-12-29 15:48` · Reviewed [#4260](https://github.com/voidzero-dev/vite-plus/pull/4260#pullrequestreview-6541701264) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-3. `2026-12-29 15:48` · Commented on [#4260](https://github.com/voidzero-dev/vite-plus/pull/4260#discussion_r5083261966) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-4. `2026-12-29 11:42` · Reviewed [#4260](https://github.com/voidzero-dev/vite-plus/pull/4260#pullrequestreview-6539707508) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-5. `2026-12-29 11:42` · Commented on [#4260](https://github.com/voidzero-dev/vite-plus/pull/4260#discussion_r5081604792) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+1. `2026-12-30 03:06` · Commented on [#4308](https://github.com/voidzero-dev/vite-plus/pull/4308#issuecomment-8196673652) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+2. `2026-12-30 02:32` · Commented on [#183](https://github.com/vooyajs/vooya/issues/183#issuecomment-8195766548) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+3. `2026-12-29 23:02` · Commented on [#183](https://github.com/vooyajs/vooya/issues/183#issuecomment-8189733742) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+4. `2026-12-29 22:17` · Reviewed [#4265](https://github.com/voidzero-dev/vite-plus/pull/4265#pullrequestreview-6546176038) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+5. `2026-12-29 22:17` · Commented on [#4265](https://github.com/voidzero-dev/vite-plus/pull/4265#discussion_r5086856697) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
