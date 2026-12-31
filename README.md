@@ -83,11 +83,11 @@
 
 Beijing time (UTC+8)
 
-1. `2026-12-30 15:56` · Opened PR [#4323](https://github.com/voidzero-dev/vite-plus/pull/4323) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-2. `2026-12-30 12:16` · Merged PR [#4296](https://github.com/voidzero-dev/vite-plus/pull/4296) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-3. `2026-12-30 10:53` · Merged PR [#4299](https://github.com/voidzero-dev/vite-plus/pull/4299) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-4. `2026-12-30 10:41` · Pushed [12af0fb](https://github.com/CoderSerio/vite-plus/commit/12af0fbf4c936f418b5cc9b208afe88123a4d80b) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
-5. `2026-12-30 10:41` · Pushed [eff6cc5](https://github.com/CoderSerio/vite-plus/commit/eff6cc5009aadb4ebf643a6f6412edbdf5588f99) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
+1. `2026-12-31 00:14` · Opened PR [#347](https://github.com/vooyajs/vooya/pull/347) in [vooyajs/vooya](https://github.com/vooyajs/vooya)
+2. `2026-12-30 22:42` · Reviewed [#4323](https://github.com/voidzero-dev/vite-plus/pull/4323#pullrequestreview-6561843809) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+3. `2026-12-30 22:42` · Commented on [#4323](https://github.com/voidzero-dev/vite-plus/pull/4323#discussion_r5099302831) in [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
+4. `2026-12-30 17:07` · Pushed [1ee2a27](https://github.com/CoderSerio/vite-plus/commit/1ee2a271115632583fe1c030218408b2f9210638) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
+5. `2026-12-30 17:04` · Pushed [adc8144](https://github.com/CoderSerio/vite-plus/commit/adc81442cb8739653a21d6b37e8ec9213b4b4a13) to [CoderSerio/vite-plus](https://github.com/CoderSerio/vite-plus)
 <!--RECENT_ACTIVITY:end-->
 
 ## 📝 Latest Blog Posts
